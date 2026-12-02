@@ -17,7 +17,6 @@
       --text-secondary: #94a3b8;
       --primary: #6366f1;
       --primary-light: #818cf8;
-      --success: #34d399;
     }
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body {
@@ -27,237 +26,127 @@
       line-height: 1.6;
       -webkit-font-smoothing: antialiased;
     }
-    .container { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
     header {
       position: sticky; top: 0; z-index: 100;
-      background: rgba(5,7,13,0.8);
+      background: rgba(5,7,13,0.85);
       backdrop-filter: blur(20px);
       border-bottom: 1px solid rgba(30,41,59,0.8);
     }
     .nav {
       display: flex; justify-content: space-between; align-items: center;
-      height: 72px;
+      height: 68px;
     }
-    .logo {
-      font-weight: 800; font-size: 1.4rem; letter-spacing: -0.6px;
-    }
+    .logo { font-weight: 800; font-size: 1.35rem; letter-spacing: -0.5px; }
     .logo span { color: var(--primary-light); }
-    .nav-right { display: flex; align-items: center; gap: 8px; }
-    .nav-link {
-      color: var(--text-secondary); text-decoration: none;
-      font-size: 0.9rem; font-weight: 500; padding: 8px 14px;
-      border-radius: 8px; transition: 0.15s;
-    }
-    .nav-link:hover { color: var(--text); background: rgba(255,255,255,0.04); }
     .nav-btn {
       background: var(--primary); color: white !important;
       padding: 9px 18px; border-radius: 9px; font-weight: 600;
-      text-decoration: none; font-size: 0.9rem; transition: 0.15s;
+      text-decoration: none; font-size: 0.9rem;
     }
-    .nav-btn:hover { background: var(--primary-light); }
     .hero {
-      padding: 110px 0 90px;
+      padding: 90px 0 70px;
       text-align: center;
-      position: relative;
-      overflow: hidden;
-    }
-    .hero::before {
-      content: '';
-      position: absolute; top: -40%; left: 50%; transform: translateX(-50%);
-      width: 800px; height: 600px;
-      background: radial-gradient(ellipse, rgba(99,102,241,0.15) 0%, transparent 70%);
-      pointer-events: none;
+      background: radial-gradient(ellipse 80% 50% at 50% -20%, rgba(99,102,241,0.14), transparent);
     }
     .badge {
-      display: inline-flex; align-items: center; gap: 8px;
+      display: inline-block;
       background: rgba(99,102,241,0.1);
       border: 1px solid rgba(99,102,241,0.25);
       color: var(--primary-light);
-      padding: 7px 16px; border-radius: 999px;
-      font-size: 0.8rem; font-weight: 600; margin-bottom: 32px;
+      padding: 6px 14px; border-radius: 999px;
+      font-size: 0.8rem; font-weight: 600; margin-bottom: 24px;
     }
     .hero h1 {
-      font-size: clamp(2.5rem, 6vw, 4rem);
-      font-weight: 800; letter-spacing: -2px; line-height: 1.08;
-      margin-bottom: 24px; position: relative;
+      font-size: clamp(2.2rem, 5vw, 3.4rem);
+      font-weight: 800; letter-spacing: -1.5px; line-height: 1.12;
+      margin-bottom: 18px;
     }
     .hero h1 .gradient {
-      background: linear-gradient(135deg, #a5b4fc 0%, #22d3ee 100%);
+      background: linear-gradient(135deg, #a5b4fc, #22d3ee);
       -webkit-background-clip: text; -webkit-text-fill-color: transparent;
     }
     .hero-sub {
-      font-size: 1.15rem; color: var(--text-secondary);
-      max-width: 520px; margin: 0 auto 40px; line-height: 1.7;
-    }
-    .hero-actions {
-      display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;
+      font-size: 1.08rem; color: var(--text-secondary);
+      max-width: 540px; margin: 0 auto 32px;
     }
     .btn {
       display: inline-flex; align-items: center; justify-content: center;
-      padding: 15px 28px; border-radius: 11px;
-      font-weight: 600; font-size: 0.95rem; text-decoration: none;
-      transition: all 0.2s;
+      padding: 13px 24px; border-radius: 10px;
+      font-weight: 600; font-size: 0.92rem; text-decoration: none;
+      transition: 0.2s;
     }
-    .btn-primary {
-      background: var(--primary); color: white;
-      box-shadow: 0 0 0 1px rgba(99,102,241,0.3), 0 8px 24px -6px rgba(99,102,241,0.4);
-    }
-    .btn-primary:hover {
-      background: var(--primary-light);
-      transform: translateY(-1px);
-    }
-    .btn-secondary {
-      background: transparent; color: var(--text);
-      border: 1px solid var(--border);
-    }
-    .btn-secondary:hover {
-      border-color: var(--border-light);
-      background: rgba(255,255,255,0.03);
-    }
-    .section { padding: 80px 0; }
-    .section-label {
-      text-align: center; font-size: 0.8rem; font-weight: 600;
-      color: var(--primary-light); letter-spacing: 0.5px;
-      text-transform: uppercase; margin-bottom: 12px;
-    }
+    .btn-primary { background: var(--primary); color: white; }
+    .btn-primary:hover { background: var(--primary-light); }
+    .section { padding: 60px 0; }
     .section-title {
-      text-align: center; font-size: 1.9rem; font-weight: 750;
-      letter-spacing: -0.8px; margin-bottom: 12px;
+      text-align: center; font-size: 1.7rem; font-weight: 750;
+      letter-spacing: -0.6px; margin-bottom: 10px;
     }
     .section-desc {
       text-align: center; color: var(--text-secondary);
-      max-width: 460px; margin: 0 auto 48px; font-size: 1rem;
+      margin-bottom: 40px; font-size: 0.98rem;
     }
     .products {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 18px;
-    }
-    @media (max-width: 720px) {
-      .products { grid-template-columns: 1fr; }
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 16px;
     }
     .card {
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 28px;
+      border-radius: 16px;
+      padding: 22px;
       display: flex; flex-direction: column;
-      transition: all 0.25s;
-      position: relative;
+      transition: 0.2s;
     }
     .card:hover {
       border-color: var(--border-light);
-      background: var(--card-hover);
       transform: translateY(-2px);
     }
     .card.featured {
       border-color: rgba(99,102,241,0.45);
-      background: linear-gradient(165deg, rgba(99,102,241,0.1) 0%, var(--card) 40%);
+      background: linear-gradient(165deg, rgba(99,102,241,0.1), var(--card) 45%);
+      position: relative;
     }
     .card.featured::before {
-      content: 'Most Complete';
-      position: absolute; top: -11px; left: 24px;
+      content: 'Core';
+      position: absolute; top: -10px; left: 18px;
       background: var(--primary); color: white;
-      font-size: 0.7rem; font-weight: 650;
-      padding: 4px 12px; border-radius: 999px;
+      font-size: 0.68rem; font-weight: 650;
+      padding: 3px 10px; border-radius: 999px;
     }
     .card h3 {
-      font-size: 1.15rem; font-weight: 700; margin-bottom: 10px;
+      font-size: 1.02rem; font-weight: 700; margin-bottom: 8px;
     }
     .card p {
-      color: var(--text-secondary); font-size: 0.9rem;
-      flex-grow: 1; margin-bottom: 22px; line-height: 1.65;
+      color: var(--text-secondary); font-size: 0.86rem;
+      flex-grow: 1; margin-bottom: 16px; line-height: 1.55;
     }
     .price-row {
-      display: flex; align-items: baseline; gap: 6px; margin-bottom: 18px;
+      display: flex; align-items: baseline; gap: 5px; margin-bottom: 14px;
     }
-    .price { font-size: 1.6rem; font-weight: 750; }
-    .price-unit { color: var(--text-secondary); font-size: 0.85rem; }
-    .card .btn { width: 100%; padding: 13px; font-size: 0.9rem; }
-    .trust-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 16px;
-    }
-    @media (max-width: 720px) {
-      .trust-grid { grid-template-columns: 1fr; }
-    }
-    .trust-item {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 24px 20px;
-      text-align: center;
-    }
-    .trust-icon {
-      width: 40px; height: 40px;
-      background: rgba(99,102,241,0.12);
-      border-radius: 10px;
-      display: flex; align-items: center; justify-content: center;
-      margin: 0 auto 14px;
-      font-size: 0.9rem; font-weight: 700; color: var(--primary-light);
-    }
-    .trust-item h4 { font-size: 0.95rem; margin-bottom: 6px; font-weight: 650; }
-    .trust-item p { color: var(--text-secondary); font-size: 0.85rem; }
-    .guarantee-box {
-      background: rgba(52,211,153,0.06);
-      border: 1px solid rgba(52,211,153,0.2);
-      border-radius: 16px;
-      padding: 32px;
-      text-align: center;
-      max-width: 580px;
-      margin: 0 auto;
-    }
-    .guarantee-box h3 {
-      color: var(--success); font-size: 1.05rem;
-      margin-bottom: 8px; font-weight: 650;
-    }
-    .guarantee-box p { color: var(--text-secondary); font-size: 0.92rem; }
-    .steps {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
-    }
-    @media (max-width: 720px) {
-      .steps { grid-template-columns: 1fr; }
-    }
-    .step { text-align: center; padding: 10px; }
-    .step-num {
-      width: 44px; height: 44px;
-      background: rgba(99,102,241,0.12);
-      color: var(--primary-light);
-      border-radius: 12px;
-      display: flex; align-items: center; justify-content: center;
-      font-weight: 700; margin: 0 auto 16px;
-    }
-    .step h4 { font-size: 1rem; margin-bottom: 6px; font-weight: 650; }
-    .step p { color: var(--text-secondary); font-size: 0.88rem; }
+    .price { font-size: 1.35rem; font-weight: 750; }
+    .price-unit { color: var(--text-secondary); font-size: 0.8rem; }
+    .card .btn { width: 100%; padding: 11px; font-size: 0.88rem; }
     .cta {
       background: linear-gradient(145deg, rgba(99,102,241,0.12), rgba(34,211,238,0.05));
       border: 1px solid rgba(99,102,241,0.22);
-      border-radius: 20px;
-      padding: 52px 32px;
+      border-radius: 18px;
+      padding: 40px 28px;
       text-align: center;
     }
-    .cta h2 {
-      font-size: 1.75rem; font-weight: 750;
-      letter-spacing: -0.6px; margin-bottom: 12px;
-    }
-    .cta p {
-      color: var(--text-secondary); margin-bottom: 28px;
-      max-width: 400px; margin-left: auto; margin-right: auto;
-    }
+    .cta h2 { font-size: 1.5rem; margin-bottom: 10px; }
+    .cta p { color: var(--text-secondary); margin-bottom: 22px; }
     footer {
       border-top: 1px solid var(--border);
-      padding: 36px 0;
+      padding: 28px 0;
       text-align: center;
       color: var(--text-secondary);
-      font-size: 0.85rem;
+      font-size: 0.84rem;
     }
     @media (max-width: 640px) {
-      .nav-link { display: none; }
-      .hero { padding: 80px 0 60px; }
-      .section { padding: 60px 0; }
+      .hero { padding: 70px 0 50px; }
     }
   </style>
 </head>
@@ -265,11 +154,7 @@
   <header>
     <div class="container nav">
       <div class="logo">Forge<span>OS</span></div>
-      <div class="nav-right">
-        <a href="#products" class="nav-link">Products</a>
-        <a href="#why" class="nav-link">Why us</a>
-        <a href="https://t.me/ForgeOSShop_bot" class="nav-btn">Open Bot</a>
-      </div>
+      <a href="https://t.me/ForgeOSShop_bot" class="nav-btn">Open Bot</a>
     </div>
   </header>
 
@@ -278,113 +163,134 @@
       <div class="badge">AI Operating Systems for Freelancers</div>
       <h1>Work with systems,<br>not <span class="gradient">random prompts</span></h1>
       <p class="hero-sub">Structured AI systems that help freelancers attract better clients, close stronger projects, deliver faster, and charge what they’re worth.</p>
-      <div class="hero-actions">
-        <a href="#products" class="btn btn-primary">View Systems</a>
-        <a href="https://t.me/ForgeOSShop_bot" class="btn btn-secondary">Buy on Telegram</a>
-      </div>
+      <a href="#products" class="btn btn-primary">View All Systems</a>
     </div>
   </section>
 
   <section class="section" id="products">
     <div class="container">
-      <div class="section-label">Products</div>
       <h2 class="section-title">Professional Systems</h2>
-      <p class="section-desc">Each one is a complete working system designed for a specific part of freelance work.</p>
+      <p class="section-desc">Complete working systems for every stage of freelance work</p>
       <div class="products">
         <div class="card featured">
           <h3>Forge OS Pro – Elite</h3>
-          <p>The complete operating system. Positioning, client acquisition, proposals, delivery, pricing, client management and weekly rhythm — all in one structured system.</p>
-          <div class="price-row">
-            <div class="price">2,990</div>
-            <div class="price-unit">Stars</div>
-          </div>
-          <a href="https://t.me/ForgeOSShop_bot" class="btn btn-primary">Get Forge OS Pro</a>
+          <p>Complete operating system: positioning, acquisition, proposals, delivery, pricing, client management and weekly rhythm.</p>
+          <div class="price-row"><div class="price">2,990</div><div class="price-unit">Stars</div></div>
+          <a href="https://t.me/ForgeOSShop_bot" class="btn btn-primary">Get this system</a>
         </div>
         <div class="card">
           <h3>Client Acquisition System</h3>
-          <p>Define your ideal client, strengthen your profile, build outreach messages, and create a consistent process for finding better clients.</p>
-          <div class="price-row">
-            <div class="price">990</div>
-            <div class="price-unit">Stars</div>
-          </div>
+          <p>Define ideal clients, improve your profile, build outreach and create a consistent acquisition process.</p>
+          <div class="price-row"><div class="price">990</div><div class="price-unit">Stars</div></div>
           <a href="https://t.me/ForgeOSShop_bot" class="btn btn-primary">Get this system</a>
         </div>
         <div class="card">
           <h3>Proposal & Closing System</h3>
-          <p>Win more projects with better discovery questions, stronger proposals, and professional responses to price objections.</p>
-          <div class="price-row">
-            <div class="price">890</div>
-            <div class="price-unit">Stars</div>
-          </div>
+          <p>Stronger discovery, better proposals and professional objection handling to win more projects.</p>
+          <div class="price-row"><div class="price">890</div><div class="price-unit">Stars</div></div>
           <a href="https://t.me/ForgeOSShop_bot" class="btn btn-primary">Get this system</a>
         </div>
         <div class="card">
           <h3>Delivery Excellence System</h3>
-          <p>Protect your time, deliver faster, control revisions, and close projects more professionally.</p>
-          <div class="price-row">
-            <div class="price">790</div>
-            <div class="price-unit">Stars</div>
-          </div>
+          <p>Protect your time, deliver faster, control revisions and close projects professionally.</p>
+          <div class="price-row"><div class="price">790</div><div class="price-unit">Stars</div></div>
           <a href="https://t.me/ForgeOSShop_bot" class="btn btn-primary">Get this system</a>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="why">
-    <div class="container">
-      <div class="section-label">Why Forge OS</div>
-      <h2 class="section-title">Built for real freelance work</h2>
-      <p class="section-desc">Not generic AI tips. Systems designed around the actual problems freelancers face.</p>
-      <div class="trust-grid">
-        <div class="trust-item">
-          <div class="trust-icon">01</div>
-          <h4>Clear structure</h4>
-          <p>Every system has a defined process so you always know what to do next.</p>
+        <div class="card">
+          <h3>Ideal Client Playbook</h3>
+          <p>Define exactly who you serve so your marketing and outreach become focused and effective.</p>
+          <div class="price-row"><div class="price">690</div><div class="price-unit">Stars</div></div>
+          <a href="https://t.me/ForgeOSShop_bot" class="btn btn-primary">Get this system</a>
         </div>
-        <div class="trust-item">
-          <div class="trust-icon">02</div>
-          <h4>Ready to use</h4>
-          <p>Open the file, copy the prompt, fill in your details, and apply it immediately.</p>
+        <div class="card">
+          <h3>LinkedIn Profile System</h3>
+          <p>Turn your profile into a clear, credible client magnet with strong headlines and About sections.</p>
+          <div class="price-row"><div class="price">590</div><div class="price-unit">Stars</div></div>
+          <a href="https://t.me/ForgeOSShop_bot" class="btn btn-primary">Get this system</a>
         </div>
-        <div class="trust-item">
-          <div class="trust-icon">03</div>
-          <h4>Freelance-focused</h4>
-          <p>Built around clients, proposals, delivery and consistency — not abstract theory.</p>
+        <div class="card">
+          <h3>Cold Outreach System</h3>
+          <p>Start real conversations with potential clients using short, respectful outreach and follow-ups.</p>
+          <div class="price-row"><div class="price">690</div><div class="price-unit">Stars</div></div>
+          <a href="https://t.me/ForgeOSShop_bot" class="btn btn-primary">Get this system</a>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container">
-      <div class="guarantee-box">
-        <h3>Practical systems, not theory</h3>
-        <p>These are designed to be used in real client work. If something is unclear, you can message the bot for support.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container">
-      <div class="section-label">Process</div>
-      <h2 class="section-title">How it works</h2>
-      <p class="section-desc">Simple path from interest to using the system</p>
-      <div class="steps">
-        <div class="step">
-          <div class="step-num">1</div>
-          <h4>Choose a system</h4>
-          <p>Pick the one that matches your current bottleneck.</p>
+        <div class="card">
+          <h3>Discovery Call System</h3>
+          <p>Run better sales conversations with strong questions, qualification and clear next steps.</p>
+          <div class="price-row"><div class="price">640</div><div class="price-unit">Stars</div></div>
+          <a href="https://t.me/ForgeOSShop_bot" class="btn btn-primary">Get this system</a>
         </div>
-        <div class="step">
-          <div class="step-num">2</div>
-          <h4>Pay in Telegram</h4>
-          <p>Complete payment with Stars inside the official bot.</p>
+        <div class="card">
+          <h3>Pricing & Packaging System</h3>
+          <p>Structure offers, present prices confidently and handle price objections without collapsing.</p>
+          <div class="price-row"><div class="price">690</div><div class="price-unit">Stars</div></div>
+          <a href="https://t.me/ForgeOSShop_bot" class="btn btn-primary">Get this system</a>
         </div>
-        <div class="step">
-          <div class="step-num">3</div>
-          <h4>Start using it</h4>
-          <p>Receive the files and apply the system right away.</p>
+        <div class="card">
+          <h3>High-Ticket Proposal System</h3>
+          <p>Write clearer, stronger proposals that reduce risk and help close better projects.</p>
+          <div class="price-row"><div class="price">790</div><div class="price-unit">Stars</div></div>
+          <a href="https://t.me/ForgeOSShop_bot" class="btn btn-primary">Get this system</a>
+        </div>
+        <div class="card">
+          <h3>Objection Handling Library</h3>
+          <p>Ready responses for price, timing and trust objections without losing authority.</p>
+          <div class="price-row"><div class="price">590</div><div class="price-unit">Stars</div></div>
+          <a href="https://t.me/ForgeOSShop_bot" class="btn btn-primary">Get this system</a>
+        </div>
+        <div class="card">
+          <h3>Project Kickoff System</h3>
+          <p>Start every project with clear scope, expectations and a professional kickoff process.</p>
+          <div class="price-row"><div class="price">490</div><div class="price-unit">Stars</div></div>
+          <a href="https://t.me/ForgeOSShop_bot" class="btn btn-primary">Get this system</a>
+        </div>
+        <div class="card">
+          <h3>Scope Protection System</h3>
+          <p>Protect your time from scope creep with firm but professional boundary scripts.</p>
+          <div class="price-row"><div class="price">550</div><div class="price-unit">Stars</div></div>
+          <a href="https://t.me/ForgeOSShop_bot" class="btn btn-primary">Get this system</a>
+        </div>
+        <div class="card">
+          <h3>Client Communication Templates</h3>
+          <p>Ready messages for updates, delays, feedback, delivery, closing and difficult situations.</p>
+          <div class="price-row"><div class="price">490</div><div class="price-unit">Stars</div></div>
+          <a href="https://t.me/ForgeOSShop_bot" class="btn btn-primary">Get this system</a>
+        </div>
+        <div class="card">
+          <h3>Revision Control System</h3>
+          <p>Handle feedback cleanly and prevent endless revision loops.</p>
+          <div class="price-row"><div class="price">490</div><div class="price-unit">Stars</div></div>
+          <a href="https://t.me/ForgeOSShop_bot" class="btn btn-primary">Get this system</a>
+        </div>
+        <div class="card">
+          <h3>Testimonial & Referral System</h3>
+          <p>Collect proof and referrals from happy clients in a natural, professional way.</p>
+          <div class="price-row"><div class="price">450</div><div class="price-unit">Stars</div></div>
+          <a href="https://t.me/ForgeOSShop_bot" class="btn btn-primary">Get this system</a>
+        </div>
+        <div class="card">
+          <h3>Rate Increase System</h3>
+          <p>Raise your prices with clear communication while protecting client relationships.</p>
+          <div class="price-row"><div class="price">550</div><div class="price-unit">Stars</div></div>
+          <a href="https://t.me/ForgeOSShop_bot" class="btn btn-primary">Get this system</a>
+        </div>
+        <div class="card">
+          <h3>Weekly Operating Rhythm</h3>
+          <p>Simple weekly planning and review system to stay focused and consistent.</p>
+          <div class="price-row"><div class="price">390</div><div class="price-unit">Stars</div></div>
+          <a href="https://t.me/ForgeOSShop_bot" class="btn btn-primary">Get this system</a>
+        </div>
+        <div class="card">
+          <h3>Personal Brand Content System</h3>
+          <p>Create focused content that attracts ideal clients and builds trust.</p>
+          <div class="price-row"><div class="price">590</div><div class="price-unit">Stars</div></div>
+          <a href="https://t.me/ForgeOSShop_bot" class="btn btn-primary">Get this system</a>
+        </div>
+        <div class="card">
+          <h3>Freelancer Offer Upgrade System</h3>
+          <p>Improve what you sell so your offer becomes clearer and more valuable.</p>
+          <div class="price-row"><div class="price">640</div><div class="price-unit">Stars</div></div>
+          <a href="https://t.me/ForgeOSShop_bot" class="btn btn-primary">Get this system</a>
         </div>
       </div>
     </div>
@@ -394,7 +300,7 @@
     <div class="container">
       <div class="cta">
         <h2>Ready to work with better systems?</h2>
-        <p>Start with Forge OS Pro Elite, or choose the system that solves the problem costing you the most right now.</p>
+        <p>Open the Telegram bot, choose a system, and start using it immediately.</p>
         <a href="https://t.me/ForgeOSShop_bot" class="btn btn-primary">Open Telegram Bot</a>
       </div>
     </div>
